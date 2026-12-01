@@ -1,4 +1,5 @@
 import PostShell from '@/components/post/PostShell';
+import styles from './layout.module.css';
 
 /**
  * Citizen Health: sketch panel frame for the post body.
@@ -7,7 +8,7 @@ import PostShell from '@/components/post/PostShell';
  */
 export default function PostLayout({ children, title, date }) {
   return (
-    <PostShell title={title} date={date}>
+    <PostShell title={title} date={date} className={styles.post}>
       {children}
     </PostShell>
   );

@@ -66,7 +66,7 @@ After I set up the basic version of this app, I did try to just see if a RAG was
 
 The agent layer was over-engineered relative to the retrieval layer. I spent the bulk of my design effort on a four-stage agent pipeline:
 
-> classify intent -> synthesize from sources -> rewrite with empathy -> audit for hallucinations
+> classify intent <span className="flowArrow" role="img" aria-label="then" /> synthesize from sources <span className="flowArrow" role="img" aria-label="then" /> rewrite with empathy <span className="flowArrow" role="img" aria-label="then" /> audit for hallucinations
 
 All that was built using the retrieval stack that underthought: fixed-size token chunks (that were chunked with paragraph and page breaks not taken into account), no rerank, no query rewrite, no metadata beyond a filename, and no evaluation harness. Huge mistake - despite the intensity of multi-agent vetting, the information given back with odd or off-topic questions was nonsense.
 
