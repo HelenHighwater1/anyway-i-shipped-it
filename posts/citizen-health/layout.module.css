@@ -1,0 +1,36 @@
+/* Inline sketch arrows for the agent-pipeline line; same /assets/arrow.svg + hues as PostShell list bullets */
+.post :global(.flowArrow) {
+  display: inline-block;
+  width: 1.35rem;
+  height: 0.3rem;
+  margin: 0 0.4rem;
+  vertical-align: middle;
+  -webkit-mask-image: url('/assets/arrow.svg');
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: left center;
+  -webkit-mask-size: contain;
+  mask-image: url('/assets/arrow.svg');
+  mask-repeat: no-repeat;
+  mask-position: left center;
+  mask-size: contain;
+}
+
+.post :global(.flowArrow:nth-of-type(5n + 1)) {
+  background-color: var(--sketch-blue);
+}
+
+.post :global(.flowArrow:nth-of-type(5n + 2)) {
+  background-color: var(--sketch-coral);
+}
+
+.post :global(.flowArrow:nth-of-type(5n + 3)) {
+  background-color: var(--sketch-green);
+}
+
+.post :global(.flowArrow:nth-of-type(5n + 4)) {
+  background-color: var(--sketch-purple);
+}
+
+.post :global(.flowArrow:nth-of-type(5n + 5)) {
+  background-color: var(--sketch-amber);
+}

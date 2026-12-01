@@ -66,7 +66,7 @@ After I set up the basic version of this app, I did try to just see if a RAG was
 
 The agent layer was over-engineered relative to the retrieval layer. I spent the bulk of my design effort on a four-stage agent pipeline:
 
-> classify intent -> synthesize from sources -> rewrite with empathy -> audit for hallucinations
+> classify intent <span className="flowArrow" role="img" aria-label="then" /> synthesize from sources <span className="flowArrow" role="img" aria-label="then" /> rewrite with empathy <span className="flowArrow" role="img" aria-label="then" /> audit for hallucinations
 
 All that was built using the retrieval stack that underthought: fixed-size token chunks (that were chunked with paragraph and page breaks not taken into account), no rerank, no query rewrite, no metadata beyond a filename, and no evaluation harness. Huge mistake - despite the intensity of multi-agent vetting, the information given back with odd or off-topic questions was nonsense.
 
@@ -101,12 +101,12 @@ Now, Devin had some great feedback about the initial one, and was confident that
 
 One really cool thing I really enjoyed doing for this new version was having a kind of preview section of the corpus - so that you could see where the info was coming from, and then actually look at the references to make sure the RAG was working correctly.
 
+</MdxMediaAside>
+
 So, anyways - I did send Citizen Health the demo, but didn't get a an interview… or even a response lol.  I do have both versions live - so check them out:
 
 - [April version](https://chart-to-chair.vercel.app/)
 - [November version](https://patient-companion-teal.vercel.app/)
-
-</MdxMediaAside>
 
 Anyways - I shipped it.
 
@@ -115,6 +115,6 @@ Anyways - I shipped it.
   src="/posts/citizen-health/assets/patient-companion-home.png"
   alt=""
   caption=""
-  stamp="/posts/citizen-health/assets/shipped-stamp.png"
-  stampAlt="Anyway, I shipped it stamp"
+  stamp="/posts/citizen-health/assets/rejected.png"
+  stampAlt="REJECTED stamp"
 />
