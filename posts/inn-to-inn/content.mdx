@@ -86,7 +86,18 @@ I feel like the biggest struggle was the cloud usage limits - it was so annoying
 
 Greptile is still the best though, and when it did review, it found real bugs, including an HTML injection through a crafted share link  (  D: yikes!!), a startup crash when browser storage is blocked, and swapped lat/lon coordinates in a detour that my tests passed anyway.
 
-**The popup wars.** The map interaction took six rounds of feedback. Clicking a pin also triggered the points of interest hiding under it. MapLibre's close-on-click closed the popup I had literally just opened. The "+ Add" picker closed when you clicked a suggestion. Changing the route left stale popups offering actions for days that no longer existed. Basically, it was clunky for the area you were focused on, and the UI was hard to follow exactly what you were adding and removing.  So with several iterations I gutted a lot of the pop-ups and features, but I think now it makes a lot more sense.  This all could have easily been avoided if I spent more time thinking of the UI and had a plan upfront.  Instead, I left it up to the AI to do the initial design, and while it did all work, it was the nature of this project that made a normal pop-up experience annoying.
+**The popup wars.**
+
+<MdxPostVideo
+  side="right"
+  lightbox
+  caption="early ux issues at work"
+  src="/posts/inn-to-inn/assets/popup-wars.mp4"
+>
+
+The map interaction took six rounds of feedback. Clicking a pin also triggered the points of interest hiding under it. MapLibre's close-on-click closed the popup I had literally just opened. The "+ Add" picker closed when you clicked a suggestion. Changing the route left stale popups offering actions for days that no longer existed. Basically, it was clunky for the area you were focused on, and the UI was hard to follow exactly what you were adding and removing.  So with several iterations I gutted a lot of the pop-ups and features, but I think now it makes a lot more sense.  This all could have easily been avoided if I spent more time thinking of the UI and had a plan upfront.  Instead, I left it up to the AI to do the initial design, and while it did all work, it was the nature of this project that made a normal pop-up experience annoying.
+
+</MdxPostVideo>
 
 ## The Google Places detour
 
@@ -100,13 +111,14 @@ I think Devin is my preferred coding tool. I've still got a few new things on my
 
 Check it out at [inn-to-inn.com](http://inn-to-inn.com/), and if you plan a trek with it, I'd genuinely love to hear how it goes.
 
-Anyway, I shipped it &macr;&#92;&#95;(&#12484;)&#95;/&macr;
-
 <MdxCenterFigure
   size="large"
   src="/posts/inn-to-inn/assets/inn-to-inn-map-overview.png"
   alt=""
   caption=""
+  href="http://inn-to-inn.com/"
   stamp="/posts/inn-to-inn/assets/shipped-stamp.png"
   stampAlt="Anyway, I shipped it stamp"
 />
+
+Anyway, I shipped it &macr;&#92;&#95;(&#12484;)&#95;/&macr;

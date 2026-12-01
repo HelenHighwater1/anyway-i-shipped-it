@@ -16,6 +16,18 @@
   text-align: center;
 }
 
+.link {
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--sketch-text, currentColor);
+  outline-offset: 4px;
+}
+
 .stamp {
   position: absolute;
   top: var(--mdx-center-figure-stamp-top, 1.5rem);
