@@ -5,6 +5,27 @@
   max-width: min(50rem, 100%);
 }
 
+.root.small {
+  max-width: min(13rem, 100%);
+}
+
+/* Video inside the lightbox dialog: explicit width since the wrapper's
+   width:100% can't resolve against the shrink-to-fit dialog container */
+.dialogVideo {
+  width: min(90vw, 52rem);
+  max-width: 1200px;
+}
+
+/* Aside mode (`side` prop): half the column, floated left/right via
+   MdxMediaAside.module.css side classes; desktop float only, mobile stacks */
+@media (min-width: 768px) {
+  .mediaHalf {
+    width: min(50%, 24rem);
+    max-width: 50%;
+    position: relative;
+  }
+}
+
 .stamp {
   position: absolute;
   top: var(--mdx-post-video-stamp-top, 2.5rem);
